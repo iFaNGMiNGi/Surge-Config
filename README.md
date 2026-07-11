@@ -8,14 +8,19 @@
 | --- | --- |
 | macOS | `https://raw.githubusercontent.com/iFaNGMiNGi/Surge-Config/main/Surge-Mac.conf` |
 | iOS | `https://raw.githubusercontent.com/iFaNGMiNGi/Surge-Config/main/Surge-iOS.conf` |
+| Clash Verge Rev | `https://raw.githubusercontent.com/iFaNGMiNGi/Surge-Config/main/Clash-Verge.yaml` |
 
 在 Surge 中选择“从 URL 下载配置”，粘贴对应链接即可。
 
 ## 开始使用
 
-1. 导入适合自己设备的配置。
-2. 在 `[Proxy]` 添加自己的节点。
-3. 将节点加入“代理”策略组，再按需选择各服务的出站策略。
+### Surge
+
+导入 Mac 或 iOS 配置后，在 `[Proxy]` 添加自己的节点，并将节点加入“代理”策略组。
+
+### Clash Verge Rev
+
+导入 `Clash-Verge.yaml` 后，在 `proxies` 添加自己的节点，并把节点名称加入“代理”策略组。
 
 ## 说明
 
